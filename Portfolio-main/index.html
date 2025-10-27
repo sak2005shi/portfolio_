@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sakshi Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="ext.js" language="javascript"></script>
+  <link rel="stylesheet"
+    href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"
+    integrity="sha384-wvfXpqpZZVQGK6TAh5PVlGOfQNHSoD2xbE+QkPxCAFlNEevoEH3Sl0sibVcOQVnN"
+    crossorigin="anonymous" />
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header>
+    <a href="#" class="logo">Portfolio</a>
+    <div class="toggle" onclick="toggleMenu();"></div>
+    <ul class="menu">
+      <li><a href="#about" onclick="toggleMenu();">About</a></li>
+      <li><a href="#services" onclick="toggleMenu();">Tech Stack</a></li>
+      <li><a href="#work" onclick="toggleMenu();">Projects</a></li>
+      <li><a href="#achievements" onclick="toggleMenu();">Achievements</a></li>
+      <li><a href="#contact" onclick="toggleMenu();">Contact</a></li>
+    </ul>
+  </header>
+
+  <!-- BANNER -->
+  <section class="banner" id="home">
+    <div class="textBx">
+      <h2>Hello, I'm <span class="wave">👋</span><br> <span>Sakshi</span></h2>
+      <h3>I'm a Computer Science Engineering Student.</h3>
+      <a href="#about" class="btn" style="background-color:red;">About Me</a>
+      <h3 style="color: rgb(15, 15, 15);">Social Connect</h3>
+      <div class="boxSocial">
+        <div class="icon"><a href="https://www.linkedin.com/in/sakshi-kumari-39329b25b" target="_blank"><i class="fa fa-linkedin-square"></i></a></div>
+        <div class="icon"><a href="https://github.com/sak2005shi" target="_blank"><i class="fa fa-github"></i></a></div>
+        <div class="icon"><a href="https://www.instagram.com/its_sakshi_062" target="_blank"><i class="fa fa-instagram"></i></a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="heading">
+      <p>Get to Know Me</p>
+      <h2>About Me</h2>
+    </div>
+    <div class="content">
+      <div class="w50">
+        <img src="images/IMG_20250117_212427.jpg" alt="Sakshi" class="proPic" />
+      </div>
+      <div class="contentBx w50">
+        <h3>Who am I?</h3>
+        <h2>I'm <b>Sakshi</b>, a passionate Computer Science undergraduate from Graphic Era Hill University, Dehradun.</h2>
+        <p>I am currently pursuing a B.Tech in Computer Science and Engineering (2022–2026) with a CGPA of 8.15. 
+        I enjoy problem-solving and creating efficient software solutions that improve user experience and system performance.</p>
+        <p>My areas of interest include <b>Web Development, Data Structures, Operating Systems, and Object-Oriented Programming</b>. 
+        I also have hands-on experience with projects involving real-time process visualization, spam detection, and multi-threading.</p>
+        <div class="heading bottom">
+          <a href="D:\Users\saksh\Downloads\Portfolio-main\Portfolio-main\images\sakshii_resume.pdf" class="btn round" target="_blank">View Resume</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECH STACK -->
+  <section class="services" id="services">
+    <div class="heading white">
+      <h2>Tech Stack & Skills</h2>
+      <p>I work with</p>
+    </div>
+    <div class="content">
+      <div class="servicesBx"><i class="fa fa-code fa-4x"></i><h3>Java</h3></div>
+      <div class="servicesBx"><i class="fa fa-cogs fa-4x"></i><h3>C++</h3></div>
+      <div class="servicesBx"><i class="fa fa-file-code-o fa-4x"></i><h3>JavaScript</h3></div>
+      <div class="servicesBx"><i class="fa fa-database fa-4x"></i><h3>MySQL</h3></div>
+      <div class="servicesBx"><i class="fa fa-desktop fa-4x"></i><h3>HTML & CSS</h3></div>
+      <div class="servicesBx"><i class="fa fa-react fa-4x"></i><h3>React.js</h3></div>
+      <div class="servicesBx"><i class="fa fa-node fa-4x"></i><h3>Node.js & Express.js</h3></div>
+      <div class="servicesBx"><i class="fa fa-bar-chart fa-4x"></i><h3>Chart.js</h3></div>
+      <div class="servicesBx"><i class="fa fa-cogs fa-4x"></i><h3>Data Structures & Algorithms</h3></div>
+      <div class="servicesBx"><i class="fa fa-server fa-4x"></i><h3>DBMS & OS Concepts</h3></div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+<section class="work" id="work">
+  <div class="heading">
+    <h2 class="projects">Projects</h2>
+    <p>Here are some of my recent works</p>
+  </div>
+  <div class="content">
+    <div class="workBx">
+      <a href="#" target="_blank">
+        <img src="images/Spam-email-classifier.png" alt="Spam Mail Classifier">
+        <p class="workbx__p"><b>Spam Mail Classifier</b></p>
+        <p>Developed a logistic regression-based model achieving 83% accuracy using TF-IDF vectorization and NLP preprocessing on 5000+ emails.</p>
+      </a>
+    </div>
+
+    <div class="workBx">
+      <a href="#" target="_blank">
+        <img src="images/process.png" alt="Process Scheduling Visualizer">
+        <p class="workbx__p"><b>Process Scheduling Visualizer</b></p>
+        <p>Built a web-based CPU scheduling simulator using Node.js and Chart.js to visualize FCFS, SJF, and Round Robin algorithms.</p>
+      </a>
+    </div>
+
+    <div class="workBx">
+      <a href="#" target="_blank">
+        <img src="images/multi.png" alt="Multi-threaded File Downloader">
+        <p class="workbx__p"><b>Multi-Threaded File Downloader</b></p>
+        <p>Created a Java application using multi-threading and byte-range HTTP requests for efficient concurrent downloads.</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+
+  <!-- ACHIEVEMENTS -->
+  <section class="achievements" id="achievements">
+    <div class="heading">
+      <h2>Achievements</h2>
+    </div>
+    <ul class="achievement-list">
+      <li>Completed <b>Cyber Security course</b> from SWAYAM NPTEL.</li>
+      <li>Earned <b>B-Certificate under NSS</b>.</li>
+      <li>Participated in <b>G20 Symposium on Digital Agriculture</b>.</li>
+    </ul>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="heading">
+      <h2>Contact Me</h2>
+      <p>Let’s connect and build something amazing together!</p>
+    </div>
+    <div class="content">
+      <div class="contactInfo">
+        <h3>Get in Touch</h3>
+        <div class="contactInfoBx">
+          <div class="box">
+            <div class="icon"><i class="fa fa-envelope"></i></div>
+            <div class="text">
+              <h3>Email</h3>
+              <p>sakshi06052005@gmail.com</p>
+            </div>
+          </div>
+          <div class="box">
+            <div class="icon"><i class="fa fa-phone"></i></div>
+            <div class="text">
+              <h3>Phone</h3>
+              <p>+91-9122450683</p>
+            </div>
+          </div>
+          <div class="box">
+            <div class="icon"><i class="fa fa-map-marker"></i></div>
+            <div class="text">
+              <h3>Location</h3>
+              <p>Patna, Bihar, India</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="socialBx">
+        <h3>Social Media</h3>
+        <div class="boxSocial">
+          <div class="icon"><a href="https://www.linkedin.com/in/sakshi-kumari-39329b25b" target="_blank"><i class="fa fa-linkedin-square"></i></a></div>
+          <div class="icon"><a href="https://github.com/sak2005shi" target="_blank"><i class="fa fa-github"></i></a></div>
+          <div class="icon"><a href="https://www.instagram.com/its_sakshi_062" target="_blank"><i class="fa fa-instagram"></i></a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
